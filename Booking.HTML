@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Skyline Airways | Flight Booking</title>
+    </head>
+    <body>
+        <h1>Book Your Flight</h1>
+        <p>Please enter your information to book a flight</p>
+        <h2>Passenger Information</h2>
+        <form>
+            <div>
+                <input type="text" name="fullname" placeholder="Enter your full name">
+            </div>
+            <div>
+                <input type="text" name="email" placeholder="Enter your email">
+            </div>
+            <div>
+                <input type="password" name="password" placeholder="Enter your password">
+            </div>
+            <h2>Select Your Travel Class</h2>
+            <input type="radio" name="travelclass" value="economy"> Economy
+            <input type="radio" name="travelclass" value="business"> Business
+            <input type="radio" name="travelclass" value="first"> First Class
+            <h2>Choose Your Destination</h2>
+            <input type="text" placeholder="Choose a destination" name="destination" list="destinations">
+            <datalist id="destinations">
+                <option value="London">
+                <option value="Dubai">
+                <option value="Istanbul">
+                <option value="New York">
+                <option value="Singapore">
+            </datalist>
+            <br>
+            <input type="submit" value="Book Flight">
+        </form>
+        <a href="Index.HTML">Return to Homepage</a>
+    </body>
+</html>
